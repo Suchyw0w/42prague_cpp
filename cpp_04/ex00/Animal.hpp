@@ -1,0 +1,27 @@
+#ifndef CPP_ANIMAL_HPP
+#define CPP_ANIMAL_HPP
+
+#include <iostream>
+
+class Animal {
+public:
+    Animal();
+
+    Animal(std::string type);
+
+    Animal(const Animal &other);
+
+    Animal &operator=(const Animal &other);
+
+    virtual ~Animal();
+
+protected:
+    std::string _type;
+
+public:
+    std::string getType(void) const;
+
+    virtual void makeSound(void) const;
+};
+
+#endif //CPP_ANIMAL_HPP
